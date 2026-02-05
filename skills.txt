@@ -1,0 +1,13 @@
+python
+java
+sql
+c++
+machine learning
+data analysis
+django
+flask
+tensorflow
+pytorch
+html
+css
+javascript
